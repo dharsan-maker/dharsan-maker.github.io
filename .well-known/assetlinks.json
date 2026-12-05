@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.dharsan_maker.twa",
+    "sha256_cert_fingerprints": ["85:DF:BB:02:51:E3:56:5A:62:2F:B9:B5:4D:D2:C9:5A:CD:AC:04:DC:A1:13:B8:66:3C:C7:2F:5D:61:AF:A5:D6"]
+  }
+}]
